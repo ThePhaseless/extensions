@@ -1,5 +1,5 @@
 # renovate: datasource=github-tags extractVersion=^release-(?<version>.*)$ depName=google/gvisor
-GVISOR_VERSION: 20260525.0
+GVISOR_VERSION: 20260615.0
 # gvisor repo 'master' branch is Bazel-bazed, so we need to find matching commit in the "go" branch
 # find the go-branch specific merge commit ("Merge release-... (automated)") which has the release-tagged commit as a parent
 GVISOR_REV: c1d6bc59c628a9ff5cddb2d7fa11e59205e27b7b
@@ -10,7 +10,7 @@ STARGZ_SNAPSHOTTER_VERSION: v0.18.2
 STARGZ_SNAPSHOTTER_SHA256: 9e92bd3aa7ca03b5265268f4db0878166cf33311b7c514e4bbd05e247484d32d
 STARGZ_SNAPSHOTTER_SHA512: 99b0df5150542192c0a969a8d5490304ad14facf6f3fac1189076ffe664c623632027cd770d6c52f330cd13155c69f47d9fc0eaf670f00c1db10cadaa147265b
 # renovate: datasource=github-releases depName=awslabs/soci-snapshotter
-SOCI_SNAPSHOTTER_VERSION: v0.14.0
+SOCI_SNAPSHOTTER_VERSION: v0.14.1
 SOCI_SNAPSHOTTER_REV: e5a21c6772046d6bc0366666a78b0286260284e4
 SOCI_SNAPSHOTTER_SHA256: bb81acc43e3ea570830c1f779e379ed6f47f829c49639dcad569d93b7a450cf3
 SOCI_SNAPSHOTTER_SHA512: 2f7ad6f2f1bddc695c33dd95fd5075bfb9c8b843ae67380d2d068696183f3fbbd0440bf45af5b3dac02ab7fa083fbec4e1929621b827db5cb6c50530344ab9ad
@@ -25,13 +25,13 @@ HARBOR_WIF_SHA256: 49c24ce5c5bca87d4d022f69836d81a4d5ca8bda2aa49eaf5fca84b0551e9
 HARBOR_WIF_SHA512: f75843847b3d4ae52f8f2ffd9838a38b6261e66cfab04f0c113a26507fc8edce8d6695fa6755e4790353fc833863acf27e6144c4b04b0c23c2b168ff4ddf1230
 
 # renovate: datasource=git-tags extractVersion=^containerd-shim-wasmedge\/(?<version>.*)$ depName=https://github.com/containerd/runwasi.git
-WASMEDGE_VERSION: v0.6.0
+WASMEDGE_VERSION: v0.6.1
 WASMEDGE_ARM64_SHA256: b331a20e7b831da13721eea6b031e5ea79f295480777274b1593e5d612021110
 WASMEDGE_ARM64_SHA512: e3ba594c82231da3583d5c7e64d342d147883a8248905e39d3f75ce7eb067a4212bd9b2c0d9538952b77b7d045824b049816f679e6ad0bb82bde21f9ad4ecb26
 WASMEDGE_AMD64_SHA256: a41256af75bb587dfa6ab7d5d8ebe92e18ea281406c563266dd96f99fb60b073
 WASMEDGE_AMD64_SHA512: bd3624d3568e7d3ca44a3257bbdf60965af5b525150c38c4cf6183adba26da026b11cb7634db6ddd8e4f6375a94af2420cf11db332ea7f3bd9b42cdddb16938f
 # renovate: datasource=git-tags depName=https://github.com/spinkube/containerd-shim-spin.git
-SPIN_VERSION: v0.24.0
+SPIN_VERSION: v0.25.1
 SPIN_ARM64_SHA256: 9cb14eda7899289d0b8085b8266f77afe27c0ebbd65f745c5291ff28cf538c47
 SPIN_ARM64_SHA512: ad021d295a078ac919b4bd6ae0ae7b06069b5e755a6d8c7cfd77422ae2d51b869971f02c0955a89b1488e35f7f864a390d5189105f9508181412e675cb0c1b6a
 SPIN_AMD64_SHA256: 558b4e92fb0b39d3e54d8a172cf83fe3b529d541bbec6ef540550c2c514fe131
